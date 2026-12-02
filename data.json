@@ -1198,5 +1198,35 @@
     "date": "2026-12-01",
     "_needsReview": false,
     "id": 80
+  },
+  {
+    "department": "GSTN",
+    "category": "Notification",
+    "title": "Advisory on amendment of Principal Place of Business for Taxpayers registered under Rule 14A, 2026",
+    "summary": "Advisory on amendment of Principal Place of Business for Taxpayers registered under Rule 14A, 2026",
+    "priority": "High",
+    "softwareImpact": true,
+    "source": "https://services.gst.gov.in/services/advisoryandreleases/read/694",
+    "keyChanges": [],
+    "effectiveDate": "2026-12-01",
+    "actionRequired": "Review the source document for details.",
+    "date": "2026-12-01",
+    "_needsReview": false,
+    "id": 81
+  },
+  {
+    "department": "GSTN",
+    "category": "Notification",
+    "title": "Advisory on Application for Cancellation of Registration, 2026",
+    "summary": "Advisory on Application for Cancellation of Registration, 2026",
+    "priority": "High",
+    "softwareImpact": true,
+    "source": "https://services.gst.gov.in/services/advisoryandreleases/read/693",
+    "keyChanges": [],
+    "effectiveDate": "2026-12-01",
+    "actionRequired": "Review the source document for details.",
+    "date": "2026-12-01",
+    "_needsReview": false,
+    "id": 82
   }
 ]
